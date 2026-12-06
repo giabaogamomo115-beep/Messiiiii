@@ -17,7 +17,7 @@ jobs:
 
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: 8.5
+          gradle-version: 8.8
 
       - name: Unzip project
         run: unzip -q backrooms-boost-project.zip -d project
